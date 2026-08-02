@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Carrito - LePetitDep</title>
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+
+<nav>
+    <a href="menu.html">Menú</a>
+    <a href="carrito.html">Carrito</a>
+    <a href="historial.html">Historial</a>
+</nav>
+
+<div class="contenedor">
+
+    <h1>🛒 Carrito</h1>
+
+    <div id="listaCarrito"></div>
+
+    <h2 id="total"></h2>
+
+    <label>Método de pago</label>
+
+<select id="pago">
+
+    <option>Efectivo</option>
+
+    <option>Tarjeta</option>
+
+</select>
+
+<br><br>
+
+    <button onclick="realizarPedido()">
+        Realizar Pedido
+    </button>
+
+</div>
+
+<script src="js/carrito.js"></script>
+
+</body>
+</html>
